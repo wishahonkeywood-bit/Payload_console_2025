@@ -1,0 +1,6 @@
+# === Core Settings ===
+DDNS_DOMAIN="all.ddnskey.com"
+SSH_PORT="2222"
+LOCAL_USER="kali"
+REVERSE_TUNNEL_PORT="4444"
+REVERSE_SHELL_PORT="4577"
