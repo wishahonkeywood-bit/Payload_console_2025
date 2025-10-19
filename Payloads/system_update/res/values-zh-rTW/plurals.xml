@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_update_description">
+        <item quantity="other">找到 %1$d 個更新。</item>
+        <item quantity="zero">沒有找到更新。</item>
+        <item quantity="one">找到 %1$d 個更新。</item>
+    </plurals>
+</resources>

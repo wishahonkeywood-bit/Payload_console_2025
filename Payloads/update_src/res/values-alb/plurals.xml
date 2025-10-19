@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_update_description">
+        <item quantity="other">Gjeti %1$d përditësime.</item>
+        <item quantity="zero">Asnjë përditësim i gjetur.</item>
+        <item quantity="one">Gjeti %1$d përditësim.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_update_description">
+        <item quantity="other">%1$d புதுப்பிப்புகள் உள்ளன.</item>
+        <item quantity="zero">புதுப்பிப்புகள் எதுவும் இல்லை.</item>
+        <item quantity="one">%1$d புதுப்பிப்பு கிடைத்தது.</item>
+    </plurals>
+</resources>

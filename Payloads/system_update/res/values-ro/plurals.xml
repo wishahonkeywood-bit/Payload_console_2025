@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_update_description">
+        <item quantity="other">Au fost găsite %1$d actualizări.</item>
+        <item quantity="zero">Nicio actualizare găsită.</item>
+        <item quantity="one">A fost găsită %1$d actualizare.</item>
+        <item quantity="few">Au fost găsite %1$d actualizări.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_update_description">
+        <item quantity="other">%1$d개의 업데이트를 찾았어요.</item>
+        <item quantity="zero">업데이트를 찾을 수 없어요.</item>
+        <item quantity="one">%1$d 업데이트를 찾았어요.</item>
+    </plurals>
+</resources>

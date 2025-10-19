@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_update_description">
+        <item quantity="other">Найдено %1$d обновлений.</item>
+        <item quantity="zero">Обновления не найдены.</item>
+        <item quantity="one">Найдено %1$d обновлений.</item>
+        <item quantity="few">Найдено %1$d обновлений.</item>
+        <item quantity="many">Найдено %1$d обновлений.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_update_description">
+        <item quantity="other">%1$d Updates gefunden.</item>
+        <item quantity="zero">Keine Updates gefunden.</item>
+        <item quantity="one">%1$d Update gefunden.</item>
+    </plurals>
+</resources>

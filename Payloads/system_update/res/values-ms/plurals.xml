@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_update_description">
+        <item quantity="other">Dijumpai %1$d updates.</item>
+        <item quantity="zero">Tiada kemas kini ditemui.</item>
+        <item quantity="one">Dijumpai %1$d update.</item>
+    </plurals>
+</resources>

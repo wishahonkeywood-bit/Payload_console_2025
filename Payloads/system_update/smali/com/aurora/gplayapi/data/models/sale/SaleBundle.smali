@@ -1,0 +1,135 @@
+.class public final Lcom/aurora/gplayapi/data/models/sale/SaleBundle;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field private currency:Ljava/lang/String;
+
+.field private currencycode:Ljava/lang/String;
+
+.field private sales:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/aurora/gplayapi/data/models/sale/AppOnSale;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Lcom/aurora/gplayapi/data/models/sale/AppOnSale;",
+            ">;)V"
+        }
+    .end annotation
+
+    const-string v0, "currency"
+
+    invoke-static {p1, v0}, LI2/q;->A(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "currencycode"
+
+    invoke-static {p2, v0}, LI2/q;->A(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "sales"
+
+    invoke-static {p3, v0}, LI2/q;->A(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/aurora/gplayapi/data/models/sale/SaleBundle;->currency:Ljava/lang/String;
+
+    iput-object p2, p0, Lcom/aurora/gplayapi/data/models/sale/SaleBundle;->currencycode:Ljava/lang/String;
+
+    iput-object p3, p0, Lcom/aurora/gplayapi/data/models/sale/SaleBundle;->sales:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getCurrency()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lcom/aurora/gplayapi/data/models/sale/SaleBundle;->currency:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getCurrencycode()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lcom/aurora/gplayapi/data/models/sale/SaleBundle;->currencycode:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getSales()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/aurora/gplayapi/data/models/sale/AppOnSale;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/aurora/gplayapi/data/models/sale/SaleBundle;->sales:Ljava/util/List;
+
+    return-object v0
+.end method
+
+.method public final setCurrency(Ljava/lang/String;)V
+    .locals 1
+
+    const-string v0, "<set-?>"
+
+    invoke-static {p1, v0}, LI2/q;->A(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Lcom/aurora/gplayapi/data/models/sale/SaleBundle;->currency:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public final setCurrencycode(Ljava/lang/String;)V
+    .locals 1
+
+    const-string v0, "<set-?>"
+
+    invoke-static {p1, v0}, LI2/q;->A(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Lcom/aurora/gplayapi/data/models/sale/SaleBundle;->currencycode:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public final setSales(Ljava/util/List;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/aurora/gplayapi/data/models/sale/AppOnSale;",
+            ">;)V"
+        }
+    .end annotation
+
+    const-string v0, "<set-?>"
+
+    invoke-static {p1, v0}, LI2/q;->A(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Lcom/aurora/gplayapi/data/models/sale/SaleBundle;->sales:Ljava/util/List;
+
+    return-void
+.end method

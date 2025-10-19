@@ -1,0 +1,6 @@
+.class public interface abstract Lb0/o;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lb0/q;
